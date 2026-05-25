@@ -1,0 +1,250 @@
+/* [project]/Desktop/Work/MEF/Ministry/PPT/ppt-fronted-and-api/src/app/globals.css [app-client] (css) */
+.moul-regular {
+  font-family: Moul, serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.siemreap-regular {
+  font-family: Siemreap, sans-serif;
+  font-style: normal;
+  font-weight: 100;
+}
+
+.siemreap-regular-input {
+  font-family: Siemreap;
+  line-height: 1.8;
+}
+
+.siemreap-bold {
+  font-family: Siemreap, sans-serif;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.battambang-thin {
+  font-family: Battambang, serif;
+  font-style: normal;
+  font-weight: 100;
+}
+
+.battambang-light {
+  font-family: Battambang, serif;
+  font-style: normal;
+  font-weight: 300;
+}
+
+.battambang-regular {
+  font-family: Battambang, serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.battambang-bold {
+  font-family: Battambang, serif;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.battambang-black {
+  font-family: Battambang, serif;
+  font-style: normal;
+  font-weight: 900;
+}
+
+.defualt_White_Shadow_Theme {
+  background-color: #fff;
+  border-style: solid;
+  border-color: #fff;
+  border-radius: 6px;
+  margin-top: 10px;
+  padding-bottom: 15px;
+  box-shadow: 0 0 12px #0000004d;
+}
+
+.defualt_White_Shadow_Theme_2 {
+  background-color: #fff;
+  border-style: solid;
+  border-color: #fff;
+  border-radius: 0;
+  box-shadow: 0 0 12px #0000004d;
+}
+
+body {
+  background-color: #fff;
+  font-family: Siemreap, sans-serif;
+  font-style: normal;
+  font-weight: 100;
+}
+
+label, h4, h5, h6, input, button, p, .btn {
+  font-family: Siemreap, sans-serif;
+  font-style: normal;
+  font-weight: 100;
+}
+
+.ProseMirror {
+  outline: none;
+  min-height: 300px;
+  padding: 12px;
+}
+
+.ProseMirror p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.ProseMirror h1 {
+  margin: .67em 0;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.ProseMirror h2 {
+  margin: .75em 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.ProseMirror h3 {
+  margin: .83em 0;
+  font-size: 1.17em;
+  font-weight: bold;
+}
+
+.ProseMirror ul, .ProseMirror ol {
+  margin: 0 0 10px;
+  padding-left: 2em;
+}
+
+.ProseMirror blockquote {
+  color: #666;
+  border-left: 3px solid #ddd;
+  margin: 0 0 10px;
+  padding-left: 1em;
+  font-style: italic;
+}
+
+.ProseMirror code {
+  background-color: #f4f4f4;
+  border-radius: 3px;
+  padding: 2px 4px;
+  font-family: monospace;
+}
+
+.ProseMirror pre {
+  background-color: #f4f4f4;
+  border-radius: 4px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.ProseMirror a {
+  color: #06c;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+}
+
+.ProseMirror hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 20px 0;
+}
+
+.ql-button:hover {
+  background-color: #f0f0f0;
+  border-color: #aaa;
+}
+
+.ql-button.active {
+  background-color: #e6e6e6;
+  border-color: #aaa;
+}
+
+[data-sonner-toaster] {
+  z-index: 9999;
+  --toast-width: 356px;
+  --toast-padding: 8px;
+  position: fixed;
+}
+
+[data-sonner-toast] {
+  background: #fff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  gap: 8px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 4px 12px #0000001a !important;
+}
+
+[data-sonner-toast][data-rich-colors="true"] {
+  background: #fff !important;
+}
+
+[data-sonner-toast][data-type="success"] {
+  border-left: 4px solid #28a745 !important;
+}
+
+[data-sonner-toast][data-type="error"] {
+  border-left: 4px solid #dc2626 !important;
+}
+
+[data-sonner-toast][data-type="warning"] {
+  border-left: 4px solid #f59e0b !important;
+}
+
+[data-sonner-toast][data-type="info"] {
+  border-left: 4px solid #3b82f6 !important;
+}
+
+[data-sonner-toast] [data-icon] {
+  margin-right: 8px !important;
+}
+
+[data-sonner-toast] [data-close-button] {
+  background: #fff !important;
+  border-radius: 50% !important;
+  margin-left: auto !important;
+  padding: 4px !important;
+}
+
+[data-sonner-toast] [data-close-button]:hover {
+  background: #fff !important;
+}
+
+[data-sonner-toast] [data-content] {
+  padding: 0 !important;
+}
+
+[data-sonner-toast] [data-title] {
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
+[data-sonner-toast] [data-description] {
+  opacity: .8;
+  margin-top: 2px;
+}
+
+.swal2-popup .swal2-confirm.custom-confirm-btn {
+  color: #fff !important;
+  background-color: #d33 !important;
+  border-radius: 9999px !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
+
+.swal2-popup .swal2-cancel.custom-cancel-btn {
+  color: #fff !important;
+  background-color: #4b5563 !important;
+  border-radius: 9999px !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
+
+/*# sourceMappingURL=Desktop_Work_MEF_Ministry_PPT_ppt-fronted-and-api_src_app_globals_css_0w3-wzy._.single.css.map*/

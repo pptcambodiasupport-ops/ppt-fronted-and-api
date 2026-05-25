@@ -1,0 +1,276 @@
+/* TextField.css - Pure Flutter Material Design */
+
+.flutter-textfield {
+  width: 100%;
+  font-family:
+    "Roboto",
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* Input Container - Flutter's Material container */
+.flutter-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Input Wrapper */
+.flutter-input-wrapper {
+  flex: 1;
+  position: relative;
+  padding-top: 16px;
+}
+
+/* Input Field */
+.flutter-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.87);
+  padding: 8px 0 8px 0;
+  transition: all 0.2s ease;
+}
+
+.flutter-input::placeholder {
+  color: rgba(0, 0, 0, 0.38);
+  font-weight: 400;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.flutter-input:focus::placeholder {
+  opacity: 1;
+}
+
+.flutter-input:disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: not-allowed;
+}
+
+/* Floating Label - Pure Flutter Material Design */
+.flutter-floating-label {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: left top;
+  background: transparent;
+}
+
+/* Flutter's famous floating animation */
+.flutter-floating-label.floating {
+  bottom: 100%;
+  transform: scale(0.75) translateY(0);
+  font-size: 16px;
+  color: darkgreen;
+  margin-bottom: -20;
+}
+
+.flutter-floating-label.focused {
+  color: darkgreen;
+}
+
+.flutter-floating-label.error {
+  color: #f44336;
+}
+
+.flutter-floating-label.floating.error {
+  color: #f44336;
+}
+
+/* Bottom Line - Flutter's signature underline */
+.flutter-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.42);
+  transition: all 0.2s ease;
+}
+
+/* Focused underline - Thicker and colored */
+.flutter-input-container.focused .flutter-bottom-line {
+  height: 2px;
+  background: darkgreen;
+}
+
+/* Error underline */
+.flutter-input-container.error .flutter-bottom-line {
+  background: #f44336;
+}
+
+.flutter-input-container.error.focused .flutter-bottom-line {
+  height: 2px;
+  background: #f44336;
+}
+
+/* Disabled underline */
+.flutter-input-container.disabled .flutter-bottom-line {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* Prefix Icons */
+.flutter-prefix {
+  display: flex;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.54);
+  transition: color 0.2s ease;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.flutter-prefix.focused {
+  color: darkgreen;
+}
+
+.flutter-prefix.error {
+  color: #f44336;
+}
+
+/* Suffix Icons */
+.flutter-suffix {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(0, 0, 0, 0.54);
+}
+
+/* Clear Button - Flutter style */
+.flutter-clear {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: rgba(0, 0, 0, 0.54);
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.flutter-clear:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.flutter-clear svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Loading Spinner */
+.flutter-spinner {
+  width: 20px;
+  height: 20px;
+  animation: flutter-spin 1s linear infinite;
+}
+
+@keyframes flutter-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Helper Text - Flutter style */
+.flutter-helper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6);
+  margin-top: 4px;
+  min-height: 20px;
+  transition: all 0.2s ease;
+}
+
+.flutter-helper svg {
+  width: 14px;
+  height: 14px;
+}
+
+.flutter-helper.error {
+  color: #f44336;
+}
+
+.flutter-helper.success {
+  color: darkgreen;
+}
+
+/* Required star */
+.flutter-required {
+  color: #f44336;
+  margin-left: 2px;
+}
+
+/* Disabled state */
+.flutter-input-container.disabled .flutter-floating-label,
+.flutter-input-container.disabled .flutter-prefix,
+.flutter-input-container.disabled .flutter-suffix {
+  color: rgba(0, 0, 0, 0.38);
+}
+
+/* Hover effect - Flutter's hover state */
+.flutter-input-container:hover:not(.disabled) .flutter-bottom-line {
+  height: 2px;
+  background: rgba(0, 0, 0, 0.87);
+}
+
+.flutter-input-container:hover:not(.disabled).focused .flutter-bottom-line {
+  background: darkgreen;
+}
+
+.flutter-input-container:hover:not(.disabled).error .flutter-bottom-line {
+  background: #f44336;
+}
+
+/* Focus ring for accessibility */
+.flutter-input:focus-visible {
+  outline: none;
+}
+
+/* Add to your TextField.css file */
+
+/* Password Toggle Button */
+.flutter-password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: rgba(0, 0, 0, 0.54);
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.flutter-password-toggle:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.flutter-password-toggle:focus {
+  outline: none;
+}
+
+.flutter-password-toggle svg {
+  width: 20px;
+  height: 20px;
+}

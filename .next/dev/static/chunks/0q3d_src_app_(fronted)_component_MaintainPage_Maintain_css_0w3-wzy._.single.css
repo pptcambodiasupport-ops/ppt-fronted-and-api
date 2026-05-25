@@ -1,0 +1,126 @@
+/* [project]/Desktop/Work/MEF/Ministry/PPT/ppt-fronted-and-api/src/app/(fronted)/component/MaintainPage/Maintain.css [app-client] (css) */
+.maintain-wrapper {
+  background: var(--bg-body, #f0fdf4);
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+  padding: 2rem;
+  font-family: Inter, system-ui, sans-serif;
+  display: flex;
+}
+
+.maintain-card {
+  background: var(--card-bg, #fff);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: var(--shadow, 0 8px 20px #10b9811f);
+  border: 1px solid var(--border, #d1fae5);
+  border-radius: 32px;
+  padding: 2.5rem;
+  animation: .4s fadeUp;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.maintain-icon {
+  color: var(--primary, #10b981);
+  margin-bottom: 1rem;
+  font-size: 4rem;
+}
+
+.maintain-title {
+  color: var(--text-main, #064e3b);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.maintain-message {
+  color: var(--text-muted, #047857);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.maintain-timer {
+  background: var(--hover-bg, #ecfdf5);
+  color: var(--text-main, #064e3b);
+  border-radius: 40px;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: 1.5rem;
+  padding: .6rem 1.2rem;
+  font-size: .9rem;
+  display: inline-flex;
+}
+
+.maintain-contact {
+  margin: 1.5rem 0;
+}
+
+.maintain-contact a {
+  color: var(--primary, #10b981);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.maintain-contact a:hover {
+  text-decoration: underline;
+}
+
+.maintain-social {
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 1.5rem 0;
+  display: flex;
+}
+
+.maintain-social a {
+  color: var(--text-muted, #047857);
+  font-size: 1.3rem;
+  transition: all .2s;
+}
+
+.maintain-social a:hover {
+  color: var(--primary, #10b981);
+  transform: translateY(-3px);
+}
+
+.maintain-footer {
+  color: var(--text-muted, #047857);
+  opacity: .7;
+  margin-top: 1.5rem;
+  font-size: .7rem;
+}
+
+.dark .maintain-card {
+  background: var(--card-bg);
+}
+
+@media (max-width: 600px) {
+  .maintain-card {
+    padding: 1.8rem;
+  }
+
+  .maintain-title {
+    font-size: 1.5rem;
+  }
+
+  .maintain-icon {
+    font-size: 3rem;
+  }
+}
+
+/*# sourceMappingURL=0q3d_src_app_%28fronted%29_component_MaintainPage_Maintain_css_0w3-wzy._.single.css.map*/

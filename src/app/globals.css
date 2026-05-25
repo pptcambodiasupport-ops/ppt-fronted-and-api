@@ -1,0 +1,305 @@
+@import url("https://fonts.googleapis.com/css2?family=Khmer&family=Moul&family=Noto+Serif+Khmer:wdth,wght@82.1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Khmer&family=Moul&family=Noto+Serif+Khmer:wdth,wght@82.1,100..900&family=Siemreap&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Khmer&family=Moul&family=Noto+Serif+Khmer:wdth,wght@82.1,100..900&family=Siemreap&display=swap");
+
+.moul-regular {
+  font-family: "Moul", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.siemreap-regular {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.siemreap-regular-input {
+  font-family: "Siemreap";
+  line-height: 1.8;
+}
+
+.siemreap-bold {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.battambang-thin {
+  font-family: "Battambang", serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.battambang-light {
+  font-family: "Battambang", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.battambang-regular {
+  font-family: "Battambang", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.battambang-bold {
+  font-family: "Battambang", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.battambang-black {
+  font-family: "Battambang", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.defualt_White_Shadow_Theme {
+  margin-top: 10px;
+  padding-bottom: 15px;
+  border-style: solid;
+  border-color: rgb(255, 255, 255);
+  background-color: white;
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.3); /* All sides */
+  border-radius: 6px;
+}
+
+.defualt_White_Shadow_Theme_2 {
+  border-style: solid;
+  border-color: rgb(255, 255, 255);
+  background-color: white;
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.3); /* All sides */
+  border-radius: 0px;
+}
+
+/* Defualt */
+body {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  background-color: white;
+}
+
+label {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+h4 {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+h5 {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+h6 {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+input {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+button {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+p {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.btn {
+  font-family: "Siemreap", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Editor content styles */
+.ProseMirror {
+  padding: 12px;
+  min-height: 300px;
+  outline: none;
+}
+
+.ProseMirror p {
+  margin: 0 0 10px 0;
+  line-height: 1.6;
+}
+
+.ProseMirror h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+  font-weight: bold;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5em;
+  margin: 0.75em 0;
+  font-weight: bold;
+}
+
+.ProseMirror h3 {
+  font-size: 1.17em;
+  margin: 0.83em 0;
+  font-weight: bold;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 2em;
+  margin: 0 0 10px 0;
+}
+
+.ProseMirror blockquote {
+  border-left: 3px solid #ddd;
+  padding-left: 1em;
+  margin: 0 0 10px 0;
+  color: #666;
+  font-style: italic;
+}
+
+.ProseMirror code {
+  background-color: #f4f4f4;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: monospace;
+}
+
+.ProseMirror pre {
+  background-color: #f4f4f4;
+  padding: 10px;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.ProseMirror a {
+  color: #0066cc;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+}
+
+.ProseMirror hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+/* Toolbar button hover effect */
+.ql-button:hover {
+  background-color: #f0f0f0;
+  border-color: #aaa;
+}
+
+.ql-button.active {
+  background-color: #e6e6e6;
+  border-color: #aaa;
+}
+
+/* Fix Sonner Toast Background and Spacing */
+[data-sonner-toaster] {
+  position: fixed;
+  z-index: 9999;
+  --toast-width: 356px;
+  --toast-padding: 8px;
+}
+
+[data-sonner-toast] {
+  background: white !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  border: 1px solid #e5e7eb !important;
+  padding: 8px 12px !important;
+  gap: 8px !important;
+}
+
+/* Remove default background */
+[data-sonner-toast][data-rich-colors="true"] {
+  background: white !important;
+}
+
+/* Custom colors for rich colors */
+[data-sonner-toast][data-type="success"] {
+  border-left: 4px solid #28a745 !important;
+}
+
+[data-sonner-toast][data-type="error"] {
+  border-left: 4px solid #dc2626 !important;
+}
+
+[data-sonner-toast][data-type="warning"] {
+  border-left: 4px solid #f59e0b !important;
+}
+
+[data-sonner-toast][data-type="info"] {
+  border-left: 4px solid #3b82f6 !important;
+}
+
+/* Icon spacing */
+[data-sonner-toast] [data-icon] {
+  margin-right: 8px !important;
+}
+
+/* Close button */
+[data-sonner-toast] [data-close-button] {
+  background: rgb(255, 255, 255) !important;
+  border-radius: 50% !important;
+  padding: 4px !important;
+  margin-left: auto !important;
+}
+
+[data-sonner-toast] [data-close-button]:hover {
+  background: rgb(255, 255, 255) !important;
+}
+
+/* Content wrapper */
+[data-sonner-toast] [data-content] {
+  padding: 0 !important;
+}
+
+/* Title */
+[data-sonner-toast] [data-title] {
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+/* Remove extra space */
+[data-sonner-toast] [data-description] {
+  margin-top: 2px;
+  opacity: 0.8;
+}
+
+.swal2-popup .swal2-confirm.custom-confirm-btn {
+  background-color: #d33 !important;
+  color: white !important;
+  border-radius: 9999px !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
+
+.swal2-popup .swal2-cancel.custom-cancel-btn {
+  background-color: #4b5563 !important;
+  color: white !important;
+  border-radius: 9999px !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
